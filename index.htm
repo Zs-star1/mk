@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطة الأسبوع التمهيدي - الصف الأول الابتدائي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Amiri', serif;
+            position: relative;
+        }
+        
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 3rem;
+            color: rgba(59, 130, 246, 0.1);
+            font-weight: bold;
+            z-index: -1;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+        
+        .day-card {
+            transition: all 0.3s ease;
+            border-right: 4px solid #3b82f6;
+        }
+        
+        .day-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .print-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        @media print {
+            .no-print { display: none !important; }
+            .watermark { color: rgba(59, 130, 246, 0.05) !important; }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <!-- العلامة المائية -->
+    <div class="watermark">عبدالرحمن الحجيلي</div>
+    
+    <div class="container mx-auto px-4 py-8 max-w-4xl">
+        <!-- الهيدر -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-8 border-t-4 border-blue-500">
+            <div class="text-center mb-6">
+                <h1 class="text-4xl font-bold text-gray-800 mb-2">📚 خطة الأسبوع التمهيدي</h1>
+                <h2 class="text-2xl text-blue-600 mb-4">الصف الأول الابتدائي</h2>
+                <div class="bg-blue-50 rounded-lg p-4 inline-block">
+                    <p class="text-lg text-gray-700"><strong>🏫 مدرسة الزبير بن العوام</strong></p>
+                    <p class="text-lg text-gray-700"><strong>📅 العام الدراسي 1447 هـ</strong></p>
+                    <p class="text-lg text-blue-600 font-bold"><strong>👨‍🏫 المعلم: عبدالرحمن الحجيلي</strong></p>
+                </div>
+            </div>
+            
+            <!-- الهدف العام -->
+            <div class="bg-gradient-to-r from-green-50 to-emerald-50 rounded-lg p-6 border-r-4 border-green-500">
+                <h3 class="text-xl font-bold text-green-700 mb-3">🎯 الهدف العام</h3>
+                <p class="text-gray-700 leading-relaxed">تهيئة الطلاب نفسياً واجتماعياً وتربوياً للاندماج في البيئة المدرسية، مع تعزيز التواصل بين المدرسة والأسرة.</p>
+            </div>
+        </div>
+
+        <!-- أيام الأسبوع -->
+        <div class="space-y-6">
+            <!-- اليوم الأول -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-4">
+                    <div class="bg-blue-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold ml-4">1</div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800">اليوم الأول (الأحد)</h3>
+                        <p class="text-blue-600 font-semibold">الاستقبال والتهيئة النفسية</p>
+                    </div>
+                </div>
+                
+                <div class="bg-yellow-50 rounded-lg p-4 mb-4">
+                    <h4 class="font-bold text-yellow-800 mb-2">🌅 الفترة الصباحية (7:00 - 9:00 ص)</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start"><span class="text-yellow-500 ml-2">🎁</span>استقبال الطلاب وأولياء الأمور بالهدايا البسيطة</li>
+
+                        <li class="flex items-start"><span class="text-yellow-500 ml-2">🎤</span>كلمة ترحيبية من مدير المدرسة أو وكيل المدرسة</li>
+                        <li class="flex items-start"><span class="text-yellow-500 ml-2">🚶</span>جولة تعريفية على مرافق المدرسة</li>
+                        <li class="flex items-start"><span class="text-yellow-500 ml-2">📚</span>توزيع الكتب المدرسية وشرح أهمية الحفاظ عليها</li>
+                        <li class="flex items-start"><span class="text-yellow-500 ml-2">⚽</span>وقت اللعب الحر مع أولياء الأمور</li>
+                    </ul>
+                </div>
+                
+
+            </div>
+
+            <!-- اليوم الثاني -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-4">
+                    <div class="bg-green-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold ml-4">2</div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800">اليوم الثاني (الاثنين)</h3>
+                        <p class="text-green-600 font-semibold">التعارف والأنشطة الحركية</p>
+                    </div>
+                </div>
+                
+                <div class="bg-yellow-50 rounded-lg p-4 mb-4">
+                    <h4 class="font-bold text-yellow-800 mb-2">🌅 الفترة الصباحية (7:00 - 9:00 ص)</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start"><span class="text-green-500 ml-2">🎵</span>مشاركة الطلاب في طابور صباحي خفيف مع أناشيد مبهجة</li>
+                        <li class="flex items-start"><span class="text-green-500 ml-2">🏃</span>ألعاب حركية مثل: تقليد الحركات، البحث عن الكنز</li>
+
+                        <li class="flex items-start"><span class="text-green-500 ml-2">📖</span>قراءة قصة قصيرة عن المدرسة باستخدام وسائل بصرية</li>
+                    </ul>
+                </div>
+                
+
+            </div>
+
+            <!-- اليوم الثالث -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-4">
+                    <div class="bg-purple-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold ml-4">3</div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800">اليوم الثالث (الثلاثاء)</h3>
+                        <p class="text-purple-600 font-semibold">التهيئة الدراسية</p>
+                    </div>
+                </div>
+                
+                <div class="bg-yellow-50 rounded-lg p-4 mb-4">
+                    <h4 class="font-bold text-yellow-800 mb-2">🌅 الفترة الصباحية (7:00 - 9:00 ص)</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start"><span class="text-purple-500 ml-2">🪑</span>تعريف الطلاب بمقاعدهم وتوزيع جداول دراسية مبسطة</li>
+                        <li class="flex items-start"><span class="text-purple-500 ml-2">✏️</span>أنشطة تعليمية خفيفة مثل كتابة الاسم أو تلوين علم المملكة</li>
+                        <li class="flex items-start"><span class="text-purple-500 ml-2">📚</span>جولة سريعة في المكتبة أو الملعب</li>
+                    </ul>
+                </div>
+                
+
+            </div>
+
+            <!-- اليوم الرابع -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-4">
+                    <div class="bg-orange-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold ml-4">4</div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800">اليوم الرابع (الأربعاء)</h3>
+                        <p class="text-orange-600 font-semibold">المشاركة في الأنشطة</p>
+                    </div>
+                </div>
+                
+                <div class="bg-yellow-50 rounded-lg p-4 mb-4">
+                    <h4 class="font-bold text-yellow-800 mb-2">🌅 الفترة الصباحية (7:00 - 9:00 ص)</h4>
+                    <ul class="space-y-2 text-gray-700">
+
+                        <li class="flex items-start"><span class="text-orange-500 ml-2">🎨</span>ورشة فنية للرسم أو استخدام الصلصال</li>
+                        <li class="flex items-start"><span class="text-orange-500 ml-2">🎵</span>لعبة جماعية مثل الكراسي الموسيقية</li>
+                    </ul>
+                </div>
+                
+
+            </div>
+
+            <!-- اليوم الخامس -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-4">
+                    <div class="bg-red-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold ml-4">5</div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800">اليوم الخامس (الخميس)</h3>
+                        <p class="text-red-600 font-semibold">حفل ختام الأسبوع التمهيدي</p>
+                    </div>
+                </div>
+                
+                <div class="bg-yellow-50 rounded-lg p-4 mb-4">
+                    <h4 class="font-bold text-yellow-800 mb-2">🌅 الفترة الصباحية (7:00 - 9:00 ص)</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start"><span class="text-red-500 ml-2">🇸🇦</span>مشاركة في النشيد الوطني مع توزيع أعلام صغيرة</li>
+                        <li class="flex items-start"><span class="text-red-500 ml-2">🎉</span>حفل ختامي يتضمن فقرات إنشادية أو مسرحية قصيرة</li>
+
+                        <li class="flex items-start"><span class="text-red-500 ml-2">👏</span>كلمة تشجيعية من المعلمين</li>
+                    </ul>
+                </div>
+                
+
+            </div>
+        </div>
+
+        <!-- الملاحظات العامة -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mt-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                <span class="text-2xl ml-2">📝</span>ملاحظات عامة
+            </h3>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="bg-indigo-50 rounded-lg p-4">
+                    <h4 class="font-bold text-indigo-800 mb-2">📱 التواصل مع الأسرة</h4>
+                    <p class="text-gray-700">إرسال رسائل يومية عبر تطبيق مدرستي أو تيليجرام</p>
+                </div>
+                <div class="bg-pink-50 rounded-lg p-4">
+                    <h4 class="font-bold text-pink-800 mb-2">📸 التوثيق</h4>
+                    <p class="text-gray-700">تصوير الأنشطة مع الحفاظ على خصوصية الطلاب</p>
+                </div>
+                <div class="bg-teal-50 rounded-lg p-4">
+                    <h4 class="font-bold text-teal-800 mb-2">🔄 المرونة</h4>
+                    <p class="text-gray-700">تعديل الجدول حسب احتياجات الطلاب</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- التوقيعات -->
+        <div class="bg-gradient-to-r from-gray-50 to-gray-100 rounded-xl shadow-lg p-6 mt-8">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">✍️ الإعداد والتوقيع</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="text-center">
+                    <div class="bg-blue-100 rounded-lg p-4 mb-2">
+                        <p class="font-bold text-blue-800">👨‍🏫 المعلم</p>
+                        <p class="text-blue-600 font-semibold">عبدالرحمن الحجيلي</p>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="bg-green-100 rounded-lg p-4 mb-2">
+                        <p class="font-bold text-green-800">👨‍💼 وكيل المدرسة</p>
+                        <p class="text-green-600 font-semibold">جهاد الحيسوني</p>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="bg-purple-100 rounded-lg p-4 mb-2">
+                        <p class="font-bold text-purple-800">👨‍💼 مدير المدرسة</p>
+                        <p class="text-purple-600 font-semibold">عبدالله المخلفي</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- زر الطباعة -->
+        <div class="text-center mt-8 no-print">
+            <button onclick="window.print()" class="print-btn text-white px-8 py-3 rounded-full font-bold text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                🖨️ طباعة الخطة
+            </button>
+        </div>
+    </div>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'975851d7b1832cfc',t:'MTc1NjI2MzYzNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
